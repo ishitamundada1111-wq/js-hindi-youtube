@@ -28,7 +28,7 @@ console.log(inBool)
 //"hitesh" ->true
 
 let n = 67;
-let n_s = String(n)
+let n_s = String(n);
 console.log(n_s);
 console.log(typeof n_s);
 
