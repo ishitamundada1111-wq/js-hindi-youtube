@@ -75,11 +75,11 @@ console.log(ins);
 
 //JSON
 //common first way:
-{
-    "name":"hitesh",
-    "coursename":"js in hindi",
-    "price":"free"
-}
+// {
+//     "name":"hitesh",
+//     "coursename":"js in hindi",
+//     "price":"free"
+// }
 
 //second way -> array form
 [
