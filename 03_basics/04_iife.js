@@ -10,7 +10,7 @@
 })();
 
 //to make both run, not putting a semicolon may create a problem like it is creating here 
-//this problem of semicolon occurs while declaring 2 IIFEs in one file.
+//this problem of semicolon occurs while declaring 2 IIFEs in one file.j
 
 (  (name) => {
     //simple IIFE
